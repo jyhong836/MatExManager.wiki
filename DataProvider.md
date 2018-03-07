@@ -1,6 +1,6 @@
 ### DataProvider
 
-A class to provide data. You need to create a subclass of `DataProvider` and implement all abstract methods. See [data provider demo](demos/DemoDataProvider.m).
+A class to provide data. You need to create a subclass of `DataProvider` and implement all abstract methods. See [data provider demo](https://github.com/jyhong836/MatExManager/blob/master/demos/DemoDataProvider.m).
 ```matlab
 function loaded = load_from_file (DP)
 % Load from file and return data in struct 'loaded'.
